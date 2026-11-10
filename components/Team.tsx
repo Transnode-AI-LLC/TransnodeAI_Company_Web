@@ -16,19 +16,38 @@ const Team: React.FC = () => {
     <div className="bg-white min-h-screen">
       
       {/* Section 1: Hero Block */}
-      <section className="relative pt-20 pb-24 px-6 overflow-hidden bg-gradient-to-b from-white to-slate-50">
-        <div className="max-w-4xl mx-auto text-center relative z-10">
+      <section className="relative pt-16 pb-20 md:pt-20 md:pb-24 px-6 overflow-hidden bg-gradient-to-b from-white to-slate-50">
+        <div className="max-w-6xl mx-auto grid items-center gap-12 md:grid-cols-[minmax(0,1.25fr)_minmax(260px,0.75fr)] relative z-10">
+          <div className="text-center md:text-left">
            {/* Subtle Floating Icons */}
-           <div className="absolute top-0 left-10 text-slate-200 animate-pulse delay-100 hidden md:block"><Globe size={48} /></div>
-           <div className="absolute top-10 right-20 text-slate-200 animate-pulse delay-300 hidden md:block"><Brain size={48} /></div>
+           <div className="absolute top-0 left-0 text-slate-200 animate-pulse delay-100 hidden md:block"><Globe size={48} /></div>
+           <div className="absolute top-10 right-0 text-slate-200 animate-pulse delay-300 hidden md:block"><Brain size={48} /></div>
            
            <h1 className="text-5xl md:text-6xl font-bold text-[#0A2540] mb-6 tracking-tight">
              {content.team.hero.title}
            </h1>
-           <div className="w-24 h-1 bg-gradient-to-r from-teal-400 to-blue-500 mx-auto rounded-full mb-8"></div>
+           <div className="w-24 h-1 bg-gradient-to-r from-teal-400 to-blue-500 mx-auto md:mx-0 rounded-full mb-8"></div>
            <p className="text-xl text-slate-600 leading-relaxed">
              {content.team.hero.subheading}
            </p>
+          </div>
+
+          <div className="relative mx-auto w-full max-w-xs">
+            <div className="absolute inset-x-4 bottom-5 h-16 rounded-full bg-blue-300/30 blur-2xl" aria-hidden="true"></div>
+            <div className="relative overflow-hidden rounded-[2rem] border border-blue-100 bg-gradient-to-b from-sky-50 to-white px-8 pt-8 shadow-xl shadow-blue-900/10">
+              <div className="absolute -right-14 -top-14 h-40 w-40 rounded-full bg-teal-300/20" aria-hidden="true"></div>
+              <div className="absolute -left-16 bottom-24 h-36 w-36 rounded-full bg-blue-300/20" aria-hidden="true"></div>
+              <img
+                src="/assets/justin-the-dolphin.png"
+                alt="Justin the Dolphin, Transnode AI's mascot"
+                className="relative mx-auto h-72 w-auto object-contain drop-shadow-[0_18px_18px_rgba(14,116,144,0.16)] md:h-80"
+              />
+              <div className="relative -mx-8 border-t border-blue-100 bg-white/90 px-6 py-4 text-center backdrop-blur-sm">
+                <p className="text-lg font-bold text-[#0A2540]">Justin the Dolphin</p>
+                <p className="text-sm font-medium text-teal-600">Transnode AI Mascot</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
