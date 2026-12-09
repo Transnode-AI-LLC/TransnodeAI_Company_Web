@@ -1,5 +1,5 @@
 import React from 'react';
-import { Shield, Rocket, Compass, Globe, Zap, Brain, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Shield, Rocket, Compass, Globe, Zap, Brain, CheckCircle2, ArrowRight, Linkedin } from 'lucide-react';
 import { useLanguage } from './LanguageContext';
 import { CONTRIBUTORS } from '../contributors';
 
@@ -17,8 +17,8 @@ const Team: React.FC = () => {
       
       {/* Section 1: Hero Block */}
       <section className="relative pt-16 pb-20 md:pt-20 md:pb-24 px-6 overflow-hidden bg-gradient-to-b from-white to-slate-50">
-        <div className="max-w-6xl mx-auto grid items-center gap-12 md:grid-cols-[minmax(0,1.25fr)_minmax(260px,0.75fr)] relative z-10">
-          <div className="text-center md:text-left">
+        <div className="max-w-4xl mx-auto text-center relative z-10">
+          <div>
            {/* Subtle Floating Icons */}
            <div className="absolute top-0 left-0 text-slate-200 animate-pulse delay-100 hidden md:block"><Globe size={48} /></div>
            <div className="absolute top-10 right-0 text-slate-200 animate-pulse delay-300 hidden md:block"><Brain size={48} /></div>
@@ -26,27 +26,10 @@ const Team: React.FC = () => {
            <h1 className="text-5xl md:text-6xl font-bold text-[#0A2540] mb-6 tracking-tight">
              {content.team.hero.title}
            </h1>
-           <div className="w-24 h-1 bg-gradient-to-r from-teal-400 to-blue-500 mx-auto md:mx-0 rounded-full mb-8"></div>
+           <div className="w-24 h-1 bg-gradient-to-r from-teal-400 to-blue-500 mx-auto rounded-full mb-8"></div>
            <p className="text-xl text-slate-600 leading-relaxed">
              {content.team.hero.subheading}
            </p>
-          </div>
-
-          <div className="relative mx-auto w-full max-w-xs">
-            <div className="absolute inset-x-4 bottom-5 h-16 rounded-full bg-blue-300/30 blur-2xl" aria-hidden="true"></div>
-            <div className="relative overflow-hidden rounded-[2rem] border border-blue-100 bg-gradient-to-b from-sky-50 to-white px-8 pt-8 shadow-xl shadow-blue-900/10">
-              <div className="absolute -right-14 -top-14 h-40 w-40 rounded-full bg-teal-300/20" aria-hidden="true"></div>
-              <div className="absolute -left-16 bottom-24 h-36 w-36 rounded-full bg-blue-300/20" aria-hidden="true"></div>
-              <img
-                src="/assets/justin-the-dolphin.png"
-                alt="Justin the Dolphin, Transnode AI's mascot"
-                className="relative mx-auto h-72 w-auto object-contain drop-shadow-[0_18px_18px_rgba(14,116,144,0.16)] md:h-80"
-              />
-              <div className="relative -mx-8 border-t border-blue-100 bg-white/90 px-6 py-4 text-center backdrop-blur-sm">
-                <p className="text-lg font-bold text-[#0A2540]">Justin the Dolphin</p>
-                <p className="text-sm font-medium text-teal-600">Transnode AI Mascot</p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -92,41 +75,83 @@ const Team: React.FC = () => {
              </p>
           </div>
 
-          {/* Abstract Avatars Visual */}
-          <div className="grid grid-cols-2 gap-6 relative">
-             <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/5 to-teal-500/5 rounded-full blur-3xl -z-10"></div>
-             
-             {/* Card 1 */}
-             <div className="bg-white p-6 rounded-2xl shadow-md border border-slate-100 flex flex-col items-center text-center transform hover:-translate-y-2 transition-transform duration-300">
-                <div className="w-20 h-20 rounded-full bg-gradient-to-br from-blue-100 to-blue-50 mb-4 flex items-center justify-center text-blue-500 font-bold text-xl">
-                  Eng
-                </div>
-                <div className="font-bold text-[#0A2540]">Engineering Lead</div>
-                <div className="text-xs text-slate-400 mt-1">Distributed Systems</div>
-             </div>
+          {/* Founders */}
+          <div className="grid gap-6 sm:grid-cols-2 relative">
+             <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/10 to-teal-500/10 rounded-full blur-3xl -z-10"></div>
 
-             {/* Card 2 */}
-             <div className="bg-white p-6 rounded-2xl shadow-md border border-slate-100 flex flex-col items-center text-center transform translate-y-8 hover:translate-y-6 transition-transform duration-300">
-                <div className="w-20 h-20 rounded-full bg-gradient-to-br from-teal-100 to-teal-50 mb-4 flex items-center justify-center text-teal-500 font-bold text-xl">
-                  Res
+             <article className="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                <div className="aspect-square overflow-hidden bg-slate-100">
+                  <img
+                    src="/assets/averie-yu.webp"
+                    alt="Averie Yu, Co-Founder and CEO of Transnode AI"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
                 </div>
-                <div className="font-bold text-[#0A2540]">Research Lead</div>
-                <div className="text-xs text-slate-400 mt-1">AI/ML Operations</div>
-             </div>
+                <div className="p-6">
+                  <p className="mb-1 text-xl font-bold text-[#0A2540]">Averie Yu</p>
+                  <p className="mb-4 font-semibold text-teal-600">Co-Founder &amp; CEO</p>
+                  <a
+                    href="https://www.linkedin.com/in/averi-zhizhen-yu-101014y/"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="View Averie Yu on LinkedIn"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 transition-colors hover:text-blue-600"
+                  >
+                    <Linkedin size={18} />
+                    LinkedIn
+                  </a>
+                </div>
+             </article>
 
-             {/* Card 3 */}
-             <div className="bg-white p-6 rounded-2xl shadow-md border border-slate-100 flex flex-col items-center text-center col-span-2 w-2/3 mx-auto transform hover:-translate-y-2 transition-transform duration-300">
-                <div className="w-20 h-20 rounded-full bg-gradient-to-br from-indigo-100 to-indigo-50 mb-4 flex items-center justify-center text-indigo-500 font-bold text-xl">
-                  Prod
+             <article className="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:translate-y-8 sm:hover:translate-y-7">
+                <div className="aspect-square overflow-hidden bg-slate-100">
+                  <img
+                    src="/assets/peixing-you.jpg"
+                    alt="Peixing You, Co-Founder and CTO of Transnode AI"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
                 </div>
-                <div className="font-bold text-[#0A2540]">Product Lead</div>
-                <div className="text-xs text-slate-400 mt-1">Cross-Border Strategy</div>
-             </div>
+                <div className="p-6">
+                  <p className="mb-1 text-xl font-bold text-[#0A2540]">Peixing You</p>
+                  <p className="mb-4 font-semibold text-blue-600">Co-Founder &amp; CTO</p>
+                  <a
+                    href="https://www.linkedin.com/in/peixing-you-64a577300/"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="View Peixing You on LinkedIn"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 transition-colors hover:text-blue-600"
+                  >
+                    <Linkedin size={18} />
+                    LinkedIn
+                  </a>
+                </div>
+             </article>
           </div>
         </div>
       </section>
 
-      {/* Section 4: Advisors & Collaborators */}
+      {/* Section 4: Mascot */}
+      <section className="overflow-hidden bg-white px-6 py-20">
+        <div className="mx-auto grid max-w-5xl items-center gap-10 rounded-[2rem] border border-blue-100 bg-gradient-to-br from-sky-50 via-white to-teal-50 p-8 shadow-sm md:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] md:p-12">
+          <div className="relative mx-auto flex h-80 w-full max-w-xs items-end justify-center">
+            <div className="absolute inset-x-8 bottom-3 h-16 rounded-full bg-blue-300/30 blur-2xl" aria-hidden="true"></div>
+            <img
+              src="/assets/justin-the-dolphin.png"
+              alt="Justin the Dolphin, Transnode AI's mascot"
+              className="relative h-full w-auto object-contain drop-shadow-[0_18px_18px_rgba(14,116,144,0.16)]"
+            />
+          </div>
+          <div className="text-center md:text-left">
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-teal-600">Meet Our Mascot</p>
+            <h2 className="mb-4 text-3xl font-bold text-[#0A2540] md:text-4xl">Justin the Dolphin</h2>
+            <p className="text-lg leading-relaxed text-slate-600">
+              Justin represents the curiosity, intelligence, and collaborative spirit behind Transnode AI.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Section 5: Advisors & Collaborators */}
       <section className="py-20 px-6 bg-white">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-[#0A2540] mb-6">{content.team.advisors.title}</h2>
@@ -149,7 +174,7 @@ const Team: React.FC = () => {
         </div>
       </section>
 
-      {/* Section 5: Contributors */} 
+      {/* Section 6: Contributors */} 
       <section className="py-20 px-6 bg-slate-50 border-y border-slate-200">
         <div className="max-w-6xl mx-auto">
           <div className="mb-10">
@@ -185,7 +210,7 @@ const Team: React.FC = () => {
         </div>
       </section>
 
-      {/* Section 6: Opportunities */}
+      {/* Section 7: Opportunities */}
       <section className="py-24 px-6 bg-[#0A2540] text-white relative overflow-hidden">
         {/* Background Gradients */}
         <div className="absolute top-0 right-0 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>

@@ -239,7 +239,7 @@ const en: ContentType = {
   trust: {
     title: "Why Students, Researchers, and Businesses Trust Us",
     points: [
-      "U.S.-based company founded by UCSD and University of Waterloo alumni",
+      "U.S.-based company founded by UCSD alumni",
       "Bridging U.S.–China technical and research ecosystems",
       "AI-first product philosophy with ethical safeguards",
       "Commitment to strict data privacy & confidentiality"
@@ -264,7 +264,7 @@ const en: ContentType = {
     roadmapBtn: "View Roadmap",
     items: [
       {
-        name: "AuthenlyUSA",
+        name: "Authenly",
         tagline: "Credibility Engine",
         points: ["AI credibility scoring", "Skill-based verification tasks", "Personalized career insight"],
         betaLink: "https://www.authenlyusa.com",
@@ -310,7 +310,7 @@ const en: ContentType = {
   team: {
     hero: {
       title: "Our Team",
-      subheading: "Our founding team brings global perspectives and academic backgrounds from top U.S., Canadian, and Chinese institutions such as Cornell University, UC San Diego, University of Waterloo, and Fudan University. We combine expertise in AI systems, backend engineering, and research operations to build reliable, intelligent tools for modern work and verification."
+      subheading: "Our founding team brings global perspectives and academic backgrounds from top U.S. and Chinese institutions such as Cornell University, UC San Diego, UC Berkeley, and Tsinghua University. We combine expertise in AI systems, backend engineering, and research operations to build reliable, intelligent tools for modern work and verification."
     },
     philosophy: {
       title: "How We Work",
@@ -338,12 +338,12 @@ const en: ContentType = {
       bullets: [
         "Cornell University",
         "UC San Diego (Computer Engineering & Economics)",
-        "Fudan University (Computer Science)",
-        "University of Waterloo",
+        "UC Berkeley",
+        "Tsinghua University (Computer Science)",
         "Experience in AI engineering, backend systems, product development, and research workflows",
         "Previously worked on machine learning, distributed systems, user research, and cross-border tech products"
       ],
-      closing: "We are expanding our core team as we develop AuthenlyUSA and our broader product ecosystem."
+      closing: "We are expanding our core team as we develop Authenly and our broader product ecosystem."
     },
     advisors: {
       title: "Advisors & Collaborators",
@@ -454,11 +454,11 @@ const en: ContentType = {
       content: [
         "TRANSNODE AI, LLC PRIVACY POLICY",
         "1. INTRODUCTION",
-        "Transnode AI, LLC ('Transnode', 'we', 'us', or 'our') respects your privacy and is committed to protecting your personal data. This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of personal data when you use our website, transnode.ai, and our associated products including AuthenlyUSA and Earnie (collectively, the 'Services'). By accessing or using our Services, you agree to the collection and use of information in accordance with this policy.",
+        "Transnode AI, LLC ('Transnode', 'we', 'us', or 'our') respects your privacy and is committed to protecting your personal data. This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of personal data when you use our website, transnode.ai, and our associated products including Authenly and Earnie (collectively, the 'Services'). By accessing or using our Services, you agree to the collection and use of information in accordance with this policy.",
         "2. INFORMATION WE COLLECT",
         "We collect several different types of information for various purposes to provide and improve our Services to you:",
         "a. Personal Identification Information: When you register for our Services, request information, or subscribe to our materials, we may ask you to provide certain personally identifiable information, including but not limited to: Email address, First and last name, Phone number, Address, State, Province, ZIP/Postal code, City.",
-        "b. Verification Data (AuthenlyUSA): To provide credibility and verification services, we may collect and process sensitive information such as government-issued identification documents, academic transcripts, professional certifications, and biometric data (specifically facial scans for identity matching). This data is processed strictly for the purpose of verification and is handled with the highest level of security.",
+        "b. Verification Data (Authenly): To provide credibility and verification services, we may collect and process sensitive information such as government-issued identification documents, academic transcripts, professional certifications, and biometric data (specifically facial scans for identity matching). This data is processed strictly for the purpose of verification and is handled with the highest level of security.",
         "c. Academic and Career Data: We collect information regarding your learning interests, academic history, and goals to facilitate accurate matching and personalized learning paths.",
         "d. Account and Authentication Data (Earnie): When you access or interact with Earnie or related services, we may collect account-related information necessary to authenticate and manage your access. This may include your username, email address, and securely stored authentication credentials. If you choose to sign in using third-party authentication providers such as Google or Apple (OAuth), we may receive limited profile information (such as your name, email address, and unique account identifier) as permitted by those providers. We do not receive or store your third-party account passwords. All authentication data is processed securely and used solely for account access, security, and service functionality.",
         "e. Usage Data: We may also collect information on how the Service is accessed and used ('Usage Data'). This Usage Data may include information such as your computer's Internet Protocol address (e.g., IP address), browser type, browser version, the pages of our Service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers, and other diagnostic data.",
@@ -515,7 +515,7 @@ const en: ContentType = {
         "7. LIMITATION OF LIABILITY: TO THE EXTENT NOT PROHIBITED BY LAW, IN NO EVENT SHALL WE BE LIABLE FOR PERSONAL INJURY OR ANY INCIDENTAL, SPECIAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER.",
         "8. LEGAL COMPLIANCE: You represent and warrant that (i) you are not located in a country that is subject to a U.S. Government embargo, and (ii) you are not listed on any U.S. Government list of prohibited or restricted parties.",
         "9. GOVERNING LAW: The laws of the State of California, excluding its conflicts of law rules, govern this license and your use of the application.",
-        "10. COMPANY-WIDE POLICY: These terms and policies apply to all products developed by Transnode AI, LLC, including but not limited to AuthenlyUSA, AI Edu, Transeed, and the Earnie app.",
+        "10. COMPANY-WIDE POLICY: These terms and policies apply to all products developed by Transnode AI, LLC, including but not limited to Authenly, AI Edu, Transeed, and the Earnie app.",
         "11. SUBSCRIPTIONS AND IN-APP PURCHASES: Transnode offers optional in-app purchases and subscription plans. All purchases are processed through either the Apple App Store or Google Play, depending on your device. By making a purchase, you agree to the store’s terms and billing policies. To manage or cancel your subscription, use your App Store or Google Play account settings.",
         "12. CONTACT: For questions regarding these Terms, please contact legal@transnode.ai."
       ]
@@ -604,7 +604,7 @@ const zh: ContentType = {
   trust: {
     title: "为什么学生、研究人员和企业信任我们",
     points: [
-      "总部位于美国加州的 UCSD 和滑铁卢大学校友创立公司",
+      "总部位于美国加州的 UCSD 校友创立公司",
       "连接中美技术和研究生系统",
       "AI 优先的产品理念，具备道德保障",
       "承诺严格的数据隐私和保密性"
@@ -629,7 +629,7 @@ const zh: ContentType = {
     roadmapBtn: "查看路线图",
     items: [
       {
-        name: "AuthenlyUSA",
+        name: "Authenly",
         tagline: "可信度引擎",
         points: ["AI 可信度评分", "基于技能的验证任务", "个性化职业洞察"],
         betaLink: "https://www.authenlyusa.com",
@@ -675,7 +675,7 @@ const zh: ContentType = {
   team: {
     hero: {
       title: "我们的团队",
-      subheading: "我们的创始团队带来全球视野和来自康奈尔大学 (Cornell University)、加州大学圣地亚哥分校、滑铁卢大学和复旦大学等中美加顶尖机构的学术背景。我们结合 AI 系统、后端工程和研究运营方面的专业知识，为现代工作和验证构建可靠的智能工具。"
+      subheading: "我们的创始团队带来全球视野和来自康奈尔大学 (Cornell University)、加州大学圣地亚哥分校、加州大学伯克利分校和清华大学等中美顶尖机构的学术背景。我们结合 AI 系统、后端工程和研究运营方面的专业知识，为现代工作和验证构建可靠的智能工具。"
     },
     philosophy: {
       title: "我们的工作方式",
@@ -703,12 +703,12 @@ const zh: ContentType = {
       bullets: [
         "康奈尔大学 (Cornell University)",
         "加州大学圣地亚哥分校 (计算机工程与经济学)",
-        "复旦大学 (计算机科学)",
-        "滑铁卢大学 (University of Waterloo)",
+        "加州大学伯克利分校 (UC Berkeley)",
+        "清华大学 (计算机科学)",
         "在 AI 工程、后端系统、产品开发和研究工作流方面拥有经验",
         "曾从事机器学习、分布式 systems、用户研究和跨境科技产品工作"
       ],
-      closing: "我们正在扩充核心团队，以开发 AuthenlyUSA 等产品。"
+      closing: "我们正在扩充核心团队，以开发 Authenly 等产品。"
     },
     advisors: {
       title: "顾问与合作者",
@@ -836,7 +836,7 @@ const zh: ContentType = {
         "7. 责任限制：在法律不禁止的范围内，在任何情况下，我们均不对人身伤害或任何附带的、特殊的、间接的或后果性的损害负责。",
         "8. 法律合规性：您声明并保证您不在受美国政府禁运的国家，且未被列入任何美国政府禁止或限制方名单。",
         "9. 适用法律：加利福尼亚州法律（不包括其冲突法规则）管辖本许可及您对应用程序的使用。",
-        "10. 公司范围政策：这些条款和政策适用于 Transnode AI, LLC 开发的所有产品，包括但不限于 AuthenlyUSA、AI Edu、Transeed 和 Earnie 应用程序。",
+        "10. 公司范围政策：这些条款和政策适用于 Transnode AI, LLC 开发的所有产品，包括但不限于 Authenly、AI Edu、Transeed 和 Earnie 应用程序。",
         "11. 订阅和应用内购买：Transnode 提供可选的应用内购买和订阅计划。所有购买均通过 Apple App Store 或 Google Play 处理，具体取决于您的设备。通过购买，您同意商店的条款和计费政策。要管理或取消您的订阅，请使用您的 App Store 或 Google Play 帐户设置。",
         "12. 联系方式：如有疑问，请联系 legal@transnode.ai。"
       ]
@@ -907,7 +907,7 @@ const es: ContentType = {
   trust: {
     title: "Por qué confían en nosotros",
     points: [
-      "Empresa con sede en EE. UU. fundada por exalumnos de UCSD y la Universidad de Waterloo",
+      "Empresa con sede en EE. UU. fundada por exalumnos de UCSD",
       "Uniendo ecosistemas técnicos y de investigación de EE. UU. y China",
       "Filosofía de producto primero IA con salvaguardas éticas",
       "Compromiso con la estricta privacidad y confidencialidad de los datos"
@@ -932,7 +932,7 @@ const es: ContentType = {
     roadmapBtn: "Ver Hoja de Ruta",
     items: [
       {
-        name: "AuthenlyUSA",
+        name: "Authenly",
         tagline: "Motor de Credibilidad",
         points: ["Puntuación de credibilidad IA", "Verificación de habilidades", "Información profesional personalizada"],
         betaLink: "https://www.authenlyusa.com",
@@ -978,7 +978,7 @@ const es: ContentType = {
   team: {
     hero: {
       title: "Nuestro Equipo",
-      subheading: "Nuestro equipo fundador aporta perspectivas globales y antecedentes académicos de las mejores instituciones de EE. UU., Canadá y China, como la Universidad de Cornell, UC San Diego, la Universidad de Waterloo y la Universidad de Fudan."
+      subheading: "Nuestro equipo fundador aporta perspectivas globales y antecedentes académicos de las mejores instituciones de EE. UU. y China, como la Universidad de Cornell, UC San Diego, UC Berkeley y la Universidad de Tsinghua."
     },
     philosophy: {
       title: "Cómo Trabajamos",
@@ -1006,8 +1006,8 @@ const es: ContentType = {
       bullets: [
         "Universidad de Cornell",
         "UC San Diego (Ingeniería Informática y Economía)",
-        "Universidad de Fudan (Ciencias de la Computación)",
-        "Universidad de Waterloo",
+        "UC Berkeley",
+        "Universidad de Tsinghua (Ciencias de la Computación)",
         "Experiencia en ingeniería de IA y sistemas backend",
         "Trabajo previo en aprendizaje automático y productos tecnológicos transfronterizos"
       ],
@@ -1139,7 +1139,7 @@ const es: ContentType = {
         "7. LIMITACIÓN DE RESPONSABILIDAD: EN LA MEDIDA EN QUE LA LEY NO LO PROHÍBA, EN NINGÚN CASO SEREMOS RESPONSABLES POR LESIONES PERSONALES O CUALQUIER DAÑO INCIDENTAL, ESPECIAL, INDIRECTO O CONSECUENTE.",
         "8. CUMPLIMIENTO LEGAL: Usted declara y garantiza que (i) no se encuentra en un país sujeto a un embargo del Gobierno de los EE. UU. y (ii) no figura en ninguna lista del Gobierno de los EE. UU. de partes prohibidas o restringidas.",
         "9. LEY APLICABLE: Las leyes del Estado de California rigen esta licencia y su uso de la aplicación.",
-        "10. POLÍTICA DE TODA LA EMPRESA: Estos términos y políticas se aplican a todos los productos desarrollados por Transnode AI, LLC, incluidos, entre otros, AuthenlyUSA, AI Edu, Transeed y la aplicación Earnie.",
+        "10. POLÍTICA DE TODA LA EMPRESA: Estos términos y políticas se aplican a todos los productos desarrollados por Transnode AI, LLC, incluidos, entre otros, Authenly, AI Edu, Transeed y la aplicación Earnie.",
         "11. SUSCRIPCIONES Y COMPRAS DENTRO DE LA APLICACIÓN: Transnode ofrece compras opcionales dentro de la aplicación y planes de suscripción. Todas las compras se procesan a través de Apple App Store o Google Play, según su dispositivo. Al realizar una compra, usted acepta los términos y las políticas de facturación de la tienda. Para administrar o cancelar su suscripción, use la configuración de su cuenta de App Store o Google Play.",
         "12. CONTACTO: Para preguntas, contáctenos en legal@transnode.ai."
       ]
@@ -1210,7 +1210,7 @@ const ko: ContentType = {
   trust: {
     title: "신뢰하는 이유",
     points: [
-      "캘리포니아 UCSD 및 워털루 대학교(University of Waterloo) 동문이 설립한 미국 기반 회사",
+      "캘리포니아 UCSD 동문이 설립한 미국 기반 회사",
       "미국-중국 기술 및 연구 생태계 연결",
       "윤리적 안전장치를 갖춘 AI 우선 제품 철학",
       "엄격한 데이터 개인 정보 보호 및 기밀 유지 약속"
@@ -1235,7 +1235,7 @@ const ko: ContentType = {
     roadmapBtn: "로드맵 보기",
     items: [
       {
-        name: "AuthenlyUSA",
+        name: "Authenly",
         tagline: "신뢰성 엔진",
         points: ["AI 신뢰성 점수", "기술 기반 검증 과제", "개인화된 진로 통찰력"],
         betaLink: "https://www.authenlyusa.com",
@@ -1281,7 +1281,7 @@ const ko: ContentType = {
   team: {
     hero: {
       title: "우리 팀",
-      subheading: "창립 팀은 코넬 대학교(Cornell University), UC San Diego, 워털루 대학교(University of Waterloo) 및 복단대학교(Fudan University)와 같은 미국, 캐나다 및 중국 최고의 기관에서 글로벌 관점과 학문적 배경을 제공합니다."
+      subheading: "창립 팀은 코넬 대학교(Cornell University), UC San Diego, UC Berkeley 및 칭화대학교(Tsinghua University)와 같은 미국과 중국 최고의 기관에서 글로벌 관점과 학문적 배경을 제공합니다."
     },
     philosophy: {
       title: "우리의 업무 방식",
@@ -1309,8 +1309,8 @@ const ko: ContentType = {
       bullets: [
         "코넬 대학교 (Cornell University)",
         "UC San Diego (컴퓨터 공학 및 경제학)",
-        "Fudan University (컴퓨터 과학)",
-        "워털루 대학교 (University of Waterloo)",
+        "UC Berkeley",
+        "Tsinghua University (컴퓨터 과학)",
         "AI 엔지니어링 및 백엔드 시스템 경험",
         "머신 러닝 및 국경 간 기술 제품 경험"
       ],
@@ -1442,7 +1442,7 @@ const ko: ContentType = {
         "7. 책임 제한: 법률이 금지하지 않는 범위 내에서 당사는 어떠한 경우에도 인명 피해나 부수적, 특별, 간접적 또는 결과적 손해에 대해 책임을 지지 않습니다.",
         "8. 법적 준수: 귀하는 (i) 미국 정부의 금수 조치 대상 국가에 거주하지 않으며, (ii) 미국 정부의 금지 또는 제한 대상 목록에 올라 있지 않음을 진술하고 보증합니다.",
         "9. 준거법: 캘리포니아 주 법률이 이 라이선스와 귀하의 애플리케이션 사용을 규정합니다.",
-        "10. 전사적 정책: 이 약관 및 정책은 AuthenlyUSA, AI Edu, Transeed 및 Earnie 앱을 포함하되 이에 국한되지 않는 Transnode AI, LLC가 개발한 모든 제품에 적용됩니다.",
+        "10. 전사적 정책: 이 약관 및 정책은 Authenly, AI Edu, Transeed 및 Earnie 앱을 포함하되 이에 국한되지 않는 Transnode AI, LLC가 개발한 모든 제품에 적용됩니다.",
         "11. 구독 및 인앱 구매: Transnode는 선택적 인앱 구매 및 구독 플랜을 제공합니다. 모든 구매는 장치에 따라 Apple App Store 또는 Google Play를 통해 처리됩니다. 구매함으로써 귀하는 해당 스토어의 약관 및 결제 정책에 동의하게 됩니다. 구독을 관리하거나 취소하려면 App Store 또는 Google Play 계정 설정을 사용하십시오.",
         "12. 문의: 문의 사항은 legal@transnode.ai로 연락주시기 바랍니다."
       ]
