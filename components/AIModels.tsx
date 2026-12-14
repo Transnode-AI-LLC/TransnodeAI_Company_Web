@@ -19,12 +19,8 @@ const AIModels: React.FC = () => {
             <div className="flex flex-wrap justify-center items-center gap-x-12 gap-y-8 md:gap-16 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-500">
                
                {/* OpenAI */}
-               <a href="https://openai.com" target="_blank" rel="noreferrer" className="flex items-center justify-center transition-transform hover:scale-105">
-                 <img 
-                   src="https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg" 
-                   alt="OpenAI" 
-                   className="h-6 md:h-7 w-auto" 
-                 />
+               <a href="https://openai.com" target="_blank" rel="noreferrer" aria-label="OpenAI" className="flex h-9 items-center justify-center transition-transform hover:scale-105">
+                 <span className="text-xl md:text-2xl font-semibold tracking-[-0.055em] text-[#111111]">OpenAI</span>
                </a>
 
                {/* Gemini */}
@@ -37,12 +33,9 @@ const AIModels: React.FC = () => {
                </a>
 
                {/* Claude (Anthropic) */}
-               <a href="https://www.anthropic.com" target="_blank" rel="noreferrer" className="flex items-center justify-center gap-2.5 transition-transform hover:scale-105">
-                 {/* Anthropic 'A' Symbol */}
-                 <svg viewBox="0 0 24 24" className="h-6 md:h-7 w-auto fill-current text-[#1c1c1c]" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M18.8 19.333h-2.333l-1.35-3.6H8.883l-1.35 3.6H5.2L12 1.333l6.8 18ZM10.05 12.733h3.9l-1.95-5.366-1.95 5.366Z" />
-                 </svg>
-                 <span className="font-serif text-xl md:text-2xl font-semibold text-[#1c1c1c] tracking-tight mt-0.5">Claude</span>
+               <a href="https://www.anthropic.com" target="_blank" rel="noreferrer" aria-label="Claude by Anthropic" className="flex h-9 items-center justify-center gap-2 transition-transform hover:scale-105">
+                 <img src="/assets/claude-mark.svg" alt="" aria-hidden="true" className="h-6 w-6 md:h-7 md:w-7" />
+                 <span className="font-serif text-xl md:text-2xl font-semibold text-[#1c1c1c] tracking-tight">Claude</span>
                </a>
 
                {/* Meta Llama */}
