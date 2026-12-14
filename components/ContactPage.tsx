@@ -42,19 +42,19 @@ const ContactPage: React.FC = () => {
         {/* Left Column: Contact Info & Socials */}
         <div className="space-y-6">
             {/* Discord Feedback Card */}
-            <div className="bg-gradient-to-br from-[#5865F2] to-[#4752C4] p-6 md:p-8 rounded-2xl shadow-lg text-white flex items-start gap-6 hover:shadow-xl transition-all group relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
-                <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+            <div className="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 shadow-sm text-slate-700 flex items-start gap-6 hover:shadow-md transition-all group relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-slate-100 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
+                <div className="w-12 h-12 bg-slate-100 border border-slate-200 text-slate-600 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                     <MessageCircle size={24} />
                 </div>
                 <div className="relative z-10">
-                    <h3 className="text-xl font-bold mb-2">{content.contact.discordTitle}</h3>
-                    <p className="text-blue-100 mb-4">{content.contact.discordFeedback}</p>
+                    <h3 className="text-xl font-bold text-[#0A2540] mb-2">{content.contact.discordTitle}</h3>
+                    <p className="text-slate-500 mb-4">{content.contact.discordFeedback}</p>
                     <a 
                       href="https://discord.gg/MePAZQ83Bc" 
                       target="_blank" 
                       rel="noreferrer"
-                      className="inline-flex items-center gap-2 px-6 py-2.5 bg-white text-[#5865F2] font-bold rounded-lg hover:bg-blue-50 transition-colors shadow-sm"
+                      className="inline-flex items-center gap-2 px-6 py-2.5 bg-slate-100 border border-slate-300 text-slate-700 font-bold rounded-lg hover:bg-slate-200 transition-colors shadow-sm"
                     >
                         {content.contact.discordJoin}
                     </a>
@@ -99,29 +99,39 @@ const ContactPage: React.FC = () => {
                       href="https://www.linkedin.com/company/transnode-llc/about" 
                       target="_blank" 
                       rel="noreferrer"
-                      className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-200 hover:border-blue-500 hover:text-blue-600 transition-all group shadow-sm"
+                      className="flex items-center gap-3 p-4 bg-blue-50 rounded-xl border border-blue-200 hover:border-blue-500 hover:bg-blue-100 transition-all group shadow-sm"
                     >
                         <Linkedin size={24} className="text-slate-400 group-hover:text-blue-600 transition-colors" />
                         <span className="font-semibold text-slate-700 group-hover:text-blue-600">{content.contact.socialPlatforms.linkedin}</span>
                     </a>
-                    
-                    <a 
-                      href="https://x.com/transnodeai?s=21"
+
+                    <a
+                      href="https://www.facebook.com/profile.php?id=100094002600344"
                       target="_blank"
                       rel="noreferrer"
-                      className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-200 hover:border-black hover:text-black transition-all group shadow-sm"
+                      className="flex items-center gap-3 p-4 bg-blue-50 rounded-xl border border-blue-200 hover:border-[#1877F2] hover:bg-blue-100 transition-all group shadow-sm"
                     >
-                        <svg viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6 text-slate-400 group-hover:text-black transition-colors">
-                            <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                        <svg viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6 text-[#1877F2] transition-transform group-hover:scale-110" aria-hidden="true">
+                            <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.414c0-3.026 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.974h-1.513c-1.49 0-1.956.931-1.956 1.887v2.259h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z" />
                         </svg>
-                        <span className="font-semibold text-slate-700 group-hover:text-black">{content.contact.socialPlatforms.twitter}</span>
+                        <span className="font-semibold text-blue-800 group-hover:text-[#1877F2]">{content.contact.socialPlatforms.facebook}</span>
+                    </a>
+                    
+                    <a 
+                      href="https://youtube.com/@transnodeai?si=581DdLmugbzzTL9H"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="flex items-center gap-3 p-4 bg-red-50 rounded-xl border border-red-200 hover:border-red-500 hover:bg-red-100 transition-all group shadow-sm"
+                    >
+                        <Youtube size={24} className="text-red-500 group-hover:text-red-600 transition-colors" />
+                        <span className="font-semibold text-red-800 group-hover:text-red-600">{content.contact.socialPlatforms.youtube}</span>
                     </a>
 
                     <a 
                       href="https://www.instagram.com/transnode.ai?igsh=NTc4MTIwNjQ2YQ%3D%3D&utm_source=qr" 
                       target="_blank" 
                       rel="noreferrer"
-                      className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-200 hover:border-pink-500 hover:text-pink-600 transition-all group shadow-sm"
+                      className="flex items-center gap-3 p-4 bg-gradient-to-br from-fuchsia-50 to-orange-50 rounded-xl border border-pink-200 hover:border-pink-500 hover:text-pink-600 transition-all group shadow-sm"
                     >
                         <Instagram size={24} className="text-slate-400 group-hover:text-pink-600 transition-colors" />
                         <span className="font-semibold text-slate-700 group-hover:text-pink-600">{content.contact.socialPlatforms.instagram}</span>
@@ -131,7 +141,7 @@ const ContactPage: React.FC = () => {
                        href="https://www.tiktok.com/@transnode.ai?_r=1&_t=ZT-91nOCyPO56r"
                        target="_blank"
                        rel="noreferrer"
-                       className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-200 hover:border-black hover:text-black transition-all group shadow-sm"
+                       className="flex items-center gap-3 p-4 bg-gradient-to-br from-cyan-50 to-rose-50 rounded-xl border border-cyan-200 hover:border-rose-400 hover:text-black transition-all group shadow-sm"
                      >
                         <svg viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6 text-slate-400 group-hover:text-black transition-colors">
                             <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
@@ -140,23 +150,25 @@ const ContactPage: React.FC = () => {
                     </a>
 
                     <a 
-                       href="https://youtube.com/@transnodeai?si=581DdLmugbzzTL9H"
+                       href="https://x.com/transnodeai?s=21"
                        target="_blank"
                        rel="noreferrer"
-                       className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-200 hover:border-red-600 hover:text-red-600 transition-all group shadow-sm"
+                       className="flex items-center gap-3 p-4 bg-gradient-to-br from-slate-50 to-violet-50 rounded-xl border border-violet-200 hover:border-slate-600 hover:bg-slate-100 transition-all group shadow-sm"
                      >
-                        <Youtube size={24} className="text-slate-400 group-hover:text-red-600 transition-colors" />
-                        <span className="font-semibold text-slate-700 group-hover:text-red-600">{content.contact.socialPlatforms.youtube}</span>
+                        <svg viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6 text-slate-700 group-hover:text-black transition-colors">
+                            <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                        </svg>
+                        <span className="font-semibold text-slate-800 group-hover:text-black">{content.contact.socialPlatforms.twitter}</span>
                     </a>
 
                     <a 
                        href="https://discord.gg/MePAZQ83Bc"
                        target="_blank"
                        rel="noreferrer"
-                       className="flex items-center gap-3 p-4 bg-[#5865F2]/10 rounded-xl border border-[#5865F2]/20 hover:bg-[#5865F2] hover:text-white transition-all group shadow-sm"
+                       className="flex items-center gap-3 p-4 bg-slate-100 rounded-xl border border-slate-300 hover:bg-slate-200 hover:border-slate-500 transition-all group shadow-sm"
                      >
-                        <MessageCircle size={24} className="text-[#5865F2] group-hover:text-white transition-colors" />
-                        <span className="font-semibold text-slate-700 group-hover:text-white">{content.contact.socialPlatforms.discord}</span>
+                        <MessageCircle size={24} className="text-slate-500 group-hover:text-slate-700 transition-colors" />
+                        <span className="font-semibold text-slate-700">{content.contact.socialPlatforms.discord}</span>
                     </a>
 
                     <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-200 shadow-sm">

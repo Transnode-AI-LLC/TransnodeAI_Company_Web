@@ -123,6 +123,7 @@ export interface ContentType {
     socialDesc: string;
     socialPlatforms: {
       linkedin: string;
+      facebook: string;
       twitter: string;
       instagram: string;
       tiktok: string;
@@ -395,6 +396,7 @@ const en: ContentType = {
     socialDesc: "Follow our journey, get the latest updates on our product launches, and join our growing community of innovators.",
     socialPlatforms: {
       linkedin: "LinkedIn",
+      facebook: "Facebook",
       twitter: "X (Twitter)",
       instagram: "Instagram",
       tiktok: "TikTok",
@@ -766,6 +768,7 @@ const zh: ContentType = {
     socialDesc: "关注我们的旅程，获取产品发布的最新更新，并加入我们要不断壮大的创新者社区。",
     socialPlatforms: {
       linkedin: "LinkedIn",
+      facebook: "Facebook",
       twitter: "X (Twitter)",
       instagram: "Instagram",
       tiktok: "TikTok",
@@ -1075,6 +1078,7 @@ const es: ContentType = {
     socialDesc: "Sigue nuestro viaje y obtén las últimas actualizaciones.",
     socialPlatforms: {
       linkedin: "LinkedIn",
+      facebook: "Facebook",
       twitter: "X (Twitter)",
       instagram: "Instagram",
       tiktok: "TikTok",
@@ -1384,6 +1388,7 @@ const ko: ContentType = {
     socialDesc: "우리의 여정을 팔로우하고 최신 업데이트를 받으세요.",
     socialPlatforms: {
       linkedin: "LinkedIn",
+      facebook: "Facebook",
       twitter: "X (Twitter)",
       instagram: "Instagram",
       tiktok: "TikTok",
