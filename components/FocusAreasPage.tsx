@@ -7,9 +7,9 @@ const FocusAreasPage: React.FC = () => {
   const icons = [ShieldCheck, BookOpen, Network, Zap];
 
   return (
-    <div className="max-w-7xl mx-auto px-6 py-12 animate-fade-in">
+    <div className="page-shell animate-fade-in">
       <div className="mb-12 text-center md:text-left">
-        <span className="text-teal-600 font-semibold tracking-wide uppercase text-sm">Our Core Pillars</span>
+        <span className="page-kicker">Our Core Pillars</span>
         <h1 className="text-4xl font-bold text-[#0A2540] mt-2 mb-4">{content.features.title}</h1>
         <p className="text-lg text-slate-600 max-w-3xl">
           At Transnode AI, we are dedicated to solving critical challenges in education, research, and global commerce.

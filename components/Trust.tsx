@@ -32,7 +32,7 @@ const Trust: React.FC = () => {
           </div>
 
           {/* Visual Representation of Trust/Collaboration */}
-          <div className="relative h-80 rounded-2xl overflow-hidden shadow-xl group">
+          <div className="neo-frame relative h-80 overflow-hidden group">
              <img 
                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
                alt="Diverse team collaborating in a modern office" 

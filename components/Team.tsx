@@ -13,7 +13,7 @@ const Team: React.FC = () => {
   };
 
   return (
-    <div className="bg-white min-h-screen">
+    <div className="min-h-screen bg-transparent">
       
       {/* Section 1: Hero Block */}
       <section className="relative pt-16 pb-20 md:pt-20 md:pb-24 px-6 overflow-hidden bg-gradient-to-b from-white to-slate-50">

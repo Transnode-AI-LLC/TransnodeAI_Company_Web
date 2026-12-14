@@ -3,6 +3,7 @@ import React from 'react';
 import { Sparkles, Layers, Cpu, Shield, ArrowRight, ExternalLink, Briefcase, CheckCircle2, Apple } from 'lucide-react';
 import { useLanguage } from './LanguageContext';
 import { PRODUCTS } from '../constants';
+import { NeoSurface } from './ui/NeoBrutal';
 
 interface ProductsPageProps {
   onJoinWaitlistClick: () => void;
@@ -13,11 +14,11 @@ const ProductsPage: React.FC<ProductsPageProps> = ({ onJoinWaitlistClick, onQuot
   const { content } = useLanguage();
 
   return (
-    <div className="max-w-7xl mx-auto px-6 py-12 animate-fade-in">
+    <div className="page-shell animate-fade-in">
       {/* Header Section */}
       <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
         <div>
-           <span className="text-teal-600 font-semibold tracking-wide uppercase text-sm">{content.products.label}</span>
+           <span className="page-kicker">{content.products.label}</span>
            <h1 className="text-4xl font-bold text-[#0A2540] mt-2 mb-4">{content.products.roadmapTitle}</h1>
            <p className="text-lg text-slate-600 max-w-2xl">
              {content.products.roadmapDesc}
@@ -30,13 +31,21 @@ const ProductsPage: React.FC<ProductsPageProps> = ({ onJoinWaitlistClick, onQuot
         {content.products.items.map((product, idx) => {
           const isService = PRODUCTS[idx]?.isService;
           const isEarnie = product.name === 'Earnie';
+          const isAuthenly = product.name === 'Authenly';
           
           return (
-            <div key={idx} className="bg-white rounded-3xl p-8 md:p-10 border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300">
+            <NeoSurface key={idx} tone={(['violet', 'cyan', 'sun'] as const)[idx % 3]} className="p-8 md:p-10">
               <div className="flex flex-col md:flex-row justify-between md:items-start mb-8 gap-4 border-b border-slate-100 pb-8">
                 <div>
+                   {isAuthenly && (
+                     <img
+                       src="/assets/authenly-logo.png"
+                       alt="Authenly"
+                       className="mb-5 h-12 w-auto max-w-[11rem] object-contain"
+                     />
+                   )}
                    <div className="flex items-center gap-4 mb-3">
-                     <h2 className="text-3xl font-bold text-[#0A2540]">{product.name}</h2>
+                     {!isAuthenly && <h2 className="text-3xl font-bold text-[#0A2540]">{product.name}</h2>}
                      {isService && (
                        <span className="text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide bg-blue-100 text-blue-800">
                          Active
@@ -86,7 +95,7 @@ const ProductsPage: React.FC<ProductsPageProps> = ({ onJoinWaitlistClick, onQuot
                               rel="noreferrer"
                               className="inline-flex items-center gap-2 text-teal-700 font-bold hover:text-teal-800 transition-colors"
                             >
-                              {product.betaLinkText?.includes('App Store') ? <Apple size={18} /> : <ExternalLink size={18} />}
+                              {product.betaLinkText?.includes('Store') ? <Apple size={18} /> : <ExternalLink size={18} />}
                               {product.betaLinkText || 'Download'}
                             </a>
                           )}
@@ -188,7 +197,7 @@ const ProductsPage: React.FC<ProductsPageProps> = ({ onJoinWaitlistClick, onQuot
                     )}
                  </div>
               </div>
-            </div>
+            </NeoSurface>
           );
         })}
       </div>

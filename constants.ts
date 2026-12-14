@@ -11,7 +11,7 @@ export const NAV_LINKS = [
 export const HERO_CONTENT = {
   headline: "Technology That Helps People and Businesses Move Forward.",
   subheadline: "We build digital products that help individuals, families, and businesses navigate important challenges and create new opportunities.",
-  ctaPrimary: "Join Early Access",
+  ctaPrimary: "Sign Up",
   ctaSecondary: "Investor Inquiry",
   ctaCrowdfund: "1 Dollar Crowdfunding Appreciation",
 };
@@ -55,7 +55,7 @@ export const TRUST_POINTS: TrustPoint[] = [
 ];
 
 export const TARGET_AUDIENCE = [
-  { title: "Students", text: "Undergraduate students seeking research experience", icon: UserCheck },
+  { title: "Parents & Families", text: "Families building healthier digital habits and brighter futures together", icon: UserCheck },
   { title: "Job Seekers", text: "Early career professionals improving resume credibility", icon: Zap },
   { title: "HR Professionals", text: "Streamlining recruitment with AI-verified candidate credentials", icon: Users },
   { title: "SMEs", text: "Cross-border businesses expanding into the U.S.", icon: Globe },
@@ -68,7 +68,7 @@ export const PRODUCTS: ProductDetail[] = [
     points: [
       "AI credibility scoring",
       "Skill-based verification tasks",
-      "Personalized career insight"
+      "ID verification API"
     ]
   },
   {
@@ -80,20 +80,20 @@ export const PRODUCTS: ProductDetail[] = [
       "Parent-child collaborative habit building"
     ],
     betaLink: "https://apps.apple.com/us/app/transeed/id6758642616",
-    betaLinkText: "Download Beta on App Store",
+    betaLinkText: "Download on Apple Store",
     websiteLink: "https://earnie.transnode.ai",
     websiteLinkText: "Visit Earnie Website",
-    milestones: ["20K+ installs", "4K+ monthly active users across Google Play & App Store"]
+    milestones: ["40K+ installs", "9K+ monthly active users across Google Play & App Store"]
   },
   {
-    name: "Web Development Service & Digital Solutions",
-    tagline: "Business Growth",
+    name: "Web & Mobile App Development Services & Digital Solutions",
+    tagline: "Professional Team",
     isService: true,
     points: [
       "Shopify",
-      "B2B landing page",
-      "local business",
-      "Website Marketing Services"
+      "AI-powered software integrations",
+      "Enterprise AI workflow improvement",
+      "B2B landing pages for businesses of all sizes"
     ]
   }
 ];

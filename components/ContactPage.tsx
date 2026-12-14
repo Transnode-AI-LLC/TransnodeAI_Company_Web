@@ -29,9 +29,9 @@ const ContactPage: React.FC = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-6 py-12 animate-fade-in">
+    <div className="page-shell animate-fade-in">
       <div className="mb-12 text-center md:text-left">
-        <span className="text-teal-600 font-semibold tracking-wide uppercase text-sm">{content.contact.tagline}</span>
+        <span className="page-kicker">{content.contact.tagline}</span>
         <h1 className="text-4xl font-bold text-[#0A2540] mt-2 mb-4">{content.contact.title}</h1>
         <p className="text-lg text-slate-600 max-w-3xl">
           {content.contact.description}
@@ -213,7 +213,7 @@ const ContactPage: React.FC = () => {
                 </h3>
                 
                 {status === 'success' ? (
-                     <div className="text-center py-12 bg-slate-50 rounded-xl border border-slate-100 animate-fade-in">
+                     <div className="text-center py-12 bg-slate-50 rounded-xl border border-slate-100 animate-fade-in" role="status" aria-live="polite">
                         <div className="w-16 h-16 bg-teal-100 text-teal-600 rounded-full flex items-center justify-center mx-auto mb-4">
                             <Send size={28} />
                         </div>
@@ -223,10 +223,13 @@ const ContactPage: React.FC = () => {
                 ) : (
                     <form onSubmit={handleSubmit} className="space-y-4">
                         <div>
-                            <label className="block text-sm font-semibold text-slate-700 mb-1.5">{content.contact.formName}</label>
+                            <label htmlFor="contact-name" className="block text-sm font-semibold text-slate-700 mb-1.5">{content.contact.formName}</label>
                             <div className="relative">
                                 <User className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
-                                <input 
+                                <input
+                                    id="contact-name"
+                                    name="name"
+                                    autoComplete="name"
                                     required
                                     type="text"
                                     placeholder="John Doe"
@@ -238,10 +241,13 @@ const ContactPage: React.FC = () => {
                         </div>
 
                         <div>
-                            <label className="block text-sm font-semibold text-slate-700 mb-1.5">{content.contact.formEmail}</label>
+                            <label htmlFor="contact-email" className="block text-sm font-semibold text-slate-700 mb-1.5">{content.contact.formEmail}</label>
                             <div className="relative">
                                 <Mail className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
-                                <input 
+                                <input
+                                    id="contact-email"
+                                    name="email"
+                                    autoComplete="email"
                                     required
                                     type="email"
                                     placeholder="john@example.com"
@@ -253,9 +259,11 @@ const ContactPage: React.FC = () => {
                         </div>
 
                         <div>
-                             <label className="block text-sm font-semibold text-slate-700 mb-1.5">{content.contact.formSubject}</label>
+                             <label htmlFor="contact-subject" className="block text-sm font-semibold text-slate-700 mb-1.5">{content.contact.formSubject}</label>
                              <div className="relative">
-                                 <select 
+                                 <select
+                                    id="contact-subject"
+                                    name="subject"
                                     className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-[#0A2540] focus:ring-1 focus:ring-[#0A2540] transition-all outline-none appearance-none"
                                     value={formState.subject}
                                     onChange={e => setFormState({...formState, subject: e.target.value})}
@@ -277,11 +285,13 @@ const ContactPage: React.FC = () => {
                         </div>
 
                         <div>
-                            <label className="block text-sm font-semibold text-slate-700 mb-1.5">
+                            <label htmlFor="contact-message" className="block text-sm font-semibold text-slate-700 mb-1.5">
                                 {content.contact.formMessage}
                                 <span className="text-slate-400 font-normal ml-1">(Optional)</span>
                             </label>
-                            <textarea 
+                            <textarea
+                                id="contact-message"
+                                name="message"
                                 rows={4}
                                 placeholder="How can we help you?"
                                 className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-[#0A2540] focus:ring-1 focus:ring-[#0A2540] transition-all outline-none resize-none"

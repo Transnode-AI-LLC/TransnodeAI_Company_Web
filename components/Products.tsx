@@ -3,6 +3,7 @@ import React from 'react';
 import { ArrowRight, Sparkles, ExternalLink } from 'lucide-react';
 import { useLanguage } from './LanguageContext';
 import { PRODUCTS } from '../constants';
+import { NeoSurface, NeoTag } from './ui/NeoBrutal';
 
 interface ProductsProps {
   onJoinWaitlistClick: () => void;
@@ -13,12 +14,12 @@ const Products: React.FC<ProductsProps> = ({ onJoinWaitlistClick, onQuoteClick }
   const { content } = useLanguage();
 
   return (
-    <section id="products" className="py-24 bg-white">
+    <section id="products" className="bg-transparent py-24">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
           <div>
-             <span className="text-teal-600 font-semibold tracking-wide uppercase text-sm">{content.products.label}</span>
-             <h2 className="text-3xl md:text-4xl font-bold text-[#0A2540] mt-2">{content.products.title}</h2>
+             <span className="page-kicker">{content.products.label}</span>
+             <h2 className="text-3xl md:text-5xl font-bold text-[#0A2540] mt-3 text-balance">{content.products.title}</h2>
           </div>
           <button className="flex items-center gap-2 text-[#0A2540] font-semibold border-b-2 border-teal-500 pb-1 hover:text-teal-600 transition-colors">
             {content.products.roadmapBtn} <ArrowRight size={16} />
@@ -28,15 +29,23 @@ const Products: React.FC<ProductsProps> = ({ onJoinWaitlistClick, onQuoteClick }
         <div className="grid md:grid-cols-3 gap-8">
           {content.products.items.map((product, idx) => {
             const isService = PRODUCTS[idx]?.isService;
+            const isAuthenly = product.name === 'Authenly';
             
             return (
-              <div key={idx} className="bg-slate-50 rounded-2xl p-8 border border-slate-100 flex flex-col h-full">
+              <NeoSurface key={idx} tone={(['violet', 'cyan', 'sun'] as const)[idx % 3]} className="startup-card flex h-full flex-col p-8">
                 <div className="mb-6">
-                  <span className={`text-xs font-bold px-2 py-1 rounded uppercase ${isService ? 'bg-blue-100 text-blue-800' : 'bg-teal-100 text-teal-800'}`}>
+                  <NeoTag tone={isService ? 'sun' : 'mint'} className="text-xs uppercase">
                     {product.status || (isService ? 'Service Available' : 'Coming Soon')}
-                  </span>
+                  </NeoTag>
                 </div>
-                <h3 className="text-2xl font-bold text-[#0A2540]">{product.name}</h3>
+                {isAuthenly && (
+                  <img
+                    src="/assets/authenly-logo.png"
+                    alt="Authenly"
+                    className="mb-5 h-11 w-auto max-w-[10rem] object-contain object-left"
+                  />
+                )}
+                {!isAuthenly && <h3 className="text-2xl font-bold text-[#0A2540]">{product.name}</h3>}
                 <p className="text-slate-500 font-medium mb-6 italic">{product.tagline}</p>
                 
                 <ul className="space-y-3 mb-8 flex-grow">
@@ -92,7 +101,7 @@ const Products: React.FC<ProductsProps> = ({ onJoinWaitlistClick, onQuoteClick }
                     {isService ? content.products.quoteBtn : content.products.waitlistBtn}
                   </button>
                 )}
-              </div>
+              </NeoSurface>
             );
           })}
         </div>

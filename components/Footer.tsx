@@ -16,8 +16,8 @@ const Footer: React.FC = () => {
   const CONFIDENTIALITY_URL = "https://www.transnode.ai/confidentiality";
 
   return (
-    <footer className="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
-      <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+    <footer className="border-t border-white/10 bg-[#071827] py-16 text-slate-400">
+      <div className="max-w-7xl mx-auto px-6 grid gap-12 md:grid-cols-4 md:gap-8">
         <div className="col-span-1 md:col-span-2">
           <div className="text-white text-xl font-bold mb-4">
             <a 
@@ -29,7 +29,7 @@ const Footer: React.FC = () => {
               Transnode AI<sup className="text-[10px] ml-0.5">TM</sup>, LLC
             </a>
           </div>
-          <p className="max-w-xs mb-4">
+          <p className="max-w-md mb-5 leading-relaxed text-slate-300">
              {content.footer.tagline}
           </p>
           <div className="text-sm">
@@ -60,19 +60,19 @@ const Footer: React.FC = () => {
         
         <div>
           <h4 className="text-white font-semibold mb-4">{content.footer.company}</h4>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-1 text-sm">
             <li>
-              <Link to="/focus" className="hover:text-teal-400 transition-colors">
+              <Link to="/focus" className="inline-flex min-h-11 items-center rounded-lg pr-3 hover:text-teal-400 transition-colors">
                 {content.nav.focus}
               </Link>
             </li>
             <li>
-              <Link to="/team" className="hover:text-teal-400 transition-colors">
+              <Link to="/team" className="inline-flex min-h-11 items-center rounded-lg pr-3 hover:text-teal-400 transition-colors">
                 {content.nav.team}
               </Link>
             </li>
             <li>
-              <Link to="/" className="hover:text-teal-400 transition-colors">
+              <Link to="/" className="inline-flex min-h-11 items-center rounded-lg pr-3 hover:text-teal-400 transition-colors">
                 Careers
               </Link>
             </li>
@@ -81,11 +81,11 @@ const Footer: React.FC = () => {
         
         <div>
           <h4 className="text-white font-semibold mb-4">{content.footer.legal}</h4>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-1 text-sm">
             <li>
               <Link 
                 to="/privacy" 
-                className="hover:text-teal-400 transition-colors"
+                className="inline-flex min-h-11 items-center rounded-lg pr-3 hover:text-teal-400 transition-colors"
               >
                 {content.legalPage.sidebar.privacy}
               </Link>
@@ -93,7 +93,7 @@ const Footer: React.FC = () => {
             <li>
               <Link 
                 to="/terms" 
-                className="hover:text-teal-400 transition-colors"
+                className="inline-flex min-h-11 items-center rounded-lg pr-3 hover:text-teal-400 transition-colors"
               >
                 {content.legalPage.sidebar.terms}
               </Link>
@@ -101,7 +101,7 @@ const Footer: React.FC = () => {
             <li>
               <Link 
                 to="/confidentiality" 
-                className="hover:text-teal-400 transition-colors"
+                className="inline-flex min-h-11 items-center rounded-lg pr-3 hover:text-teal-400 transition-colors"
               >
                 {content.legalPage.sidebar.confidentiality}
               </Link>
@@ -137,13 +137,14 @@ const Footer: React.FC = () => {
           </div>
         </div>
         
-        <div className="flex items-center gap-2 bg-slate-800 p-1 rounded-lg">
+        <div className="flex flex-wrap items-center justify-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] p-1.5">
            <Globe size={16} className="ml-2 text-slate-500" />
            {(['en', 'zh', 'es', 'ko'] as Language[]).map((lang) => (
              <button
                key={lang}
                onClick={() => setLanguage(lang)}
-               className={`px-3 py-1.5 rounded-md text-xs font-semibold transition-all ${
+               aria-pressed={language === lang}
+               className={`min-h-10 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
                  language === lang 
                    ? 'bg-teal-600 text-white shadow-sm' 
                    : 'text-slate-400 hover:text-white hover:bg-slate-700'

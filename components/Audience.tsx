@@ -2,6 +2,7 @@
 import React from 'react';
 import { useLanguage } from './LanguageContext';
 import { UserCheck, Zap, Users, Globe } from 'lucide-react';
+import { NeoSurface } from './ui/NeoBrutal';
 
 const Audience: React.FC = () => {
   const { content } = useLanguage();
@@ -21,15 +22,15 @@ const Audience: React.FC = () => {
           {content.audience.items.map((item, idx) => {
             const Icon = icons[idx];
             return (
-              <div key={idx} className="bg-white/5 backdrop-blur-sm border border-white/10 p-6 rounded-xl hover:bg-white/10 transition-colors">
-                <div className="w-10 h-10 bg-teal-500/20 rounded-lg flex items-center justify-center mb-4 text-teal-300">
+              <NeoSurface key={idx} tone={(['cyan', 'rose', 'sun', 'mint'] as const)[idx % 4]} className="p-6 text-[#172033]">
+                <div className="w-10 h-10 border-2 border-[#172033] bg-white rounded-md flex items-center justify-center mb-4 text-violet-700 shadow-[3px_3px_0_#172033]">
                   <Icon size={20} />
                 </div>
                 <h3 className="text-xl font-bold mb-2">{item.title}</h3>
-                <p className="text-sm text-slate-300">
+                <p className="text-sm text-slate-800">
                   {item.text}
                 </p>
-              </div>
+              </NeoSurface>
             );
           })}
         </div>

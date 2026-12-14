@@ -191,7 +191,7 @@ const en: ContentType = {
     focus: "Focus Areas",
     products: "Products",
     team: "Team",
-    contact: "Contact Us"
+    contact: "Interest Form"
   },
   hero: {
     badge: "AI for Global Impact",
@@ -199,7 +199,7 @@ const en: ContentType = {
     headlineHighlight: "Helps People",
     headlineEnd: "and Businesses Move Forward.",
     subheadline: "We build digital products that help individuals, families, and businesses navigate important challenges and create new opportunities.",
-    ctaPrimary: "Join Early Access",
+    ctaPrimary: "Sign Up",
     ctaSecondary: "Investor Inquiry",
     ctaCrowdfund: "1 Dollar Crowdfunding Appreciation"
   },
@@ -252,7 +252,7 @@ const en: ContentType = {
     title: "Who We Help",
     subtitle: "Empowering the next generation of researchers, professionals, and global innovators.",
     items: [
-      { title: "Students", text: "Undergraduate students seeking research experience" },
+      { title: "Parents & Families", text: "Families building healthier digital habits and brighter futures together" },
       { title: "Job Seekers", text: "Early career professionals improving resume credibility" },
       { title: "HR Professionals", text: "Streamlining recruitment with AI-verified candidate credentials" },
       { title: "SMEs", text: "Cross-border businesses expanding into the U.S." }
@@ -260,30 +260,30 @@ const en: ContentType = {
   },
   products: {
     label: "Innovation Pipeline",
-    title: "What We're Building (Preview)",
+    title: "What We're Building",
     roadmapBtn: "View Roadmap",
     items: [
       {
         name: "Authenly",
         tagline: "Credibility Engine",
-        points: ["AI credibility scoring", "Skill-based verification tasks", "Personalized career insight"],
+        points: ["AI credibility scoring", "Skill-based verification tasks", "ID verification API"],
         betaLink: "https://www.authenlyusa.com",
-        betaLinkText: "Visit the Product Website"
+        betaLinkText: "Visit Authenly"
       },
       {
         name: "Earnie",
         tagline: "iOS App to Solve Parent's Headache of Kid's Screentime Problem",
         points: ["Apple Screen Time API for secure monitoring", "Incentivized digital detox with real rewards", "Parent-child collaborative habit building"],
         betaLink: "https://apps.apple.com/us/app/transeed/id6758642616",
-        betaLinkText: "Download Beta on App Store",
+        betaLinkText: "Download on Apple Store",
         websiteLink: "https://earnie.transnode.ai",
         websiteLinkText: "Visit Earnie Website",
-        milestones: ["20K+ installs", "4K+ monthly active users across Google Play & App Store"]
+        milestones: ["40K+ installs", "9K+ monthly active users across Google Play & App Store"]
       },
       {
-        name: "Web Development Service & Digital Solutions",
-        tagline: "Business Growth",
-        points: ["Shopify", "B2B landing page", "local business", "Website Marketing Services"]
+        name: "Web & Mobile App Development Services & Digital Solutions",
+        tagline: "Professional Team",
+        points: ["Shopify", "AI-powered software integrations", "Enterprise AI workflow improvement", "B2B landing pages for businesses of all sizes"]
       }
     ],
     waitlistBtn: "Join Waitlist",
@@ -304,6 +304,12 @@ const en: ContentType = {
         desc: "",
         link: "https://www.onprimeglobal.com",
         url: "www.onprimeglobal.com"
+      },
+      {
+        name: "Duo Academy Competition Platform",
+        desc: "",
+        link: "https://competition.duoacademy.org/",
+        url: "competition.duoacademy.org"
       }
     ]
   },
@@ -556,7 +562,7 @@ const zh: ContentType = {
     focus: "核心领域",
     products: "产品",
     team: "团队",
-    contact: "联系我们"
+    contact: "意向表单"
   },
   hero: {
     badge: "AI 助力全球影响力",
@@ -564,7 +570,7 @@ const zh: ContentType = {
     headlineHighlight: "个人与企业",
     headlineEnd: "不断向前。",
     subheadline: "我们打造数字产品，帮助个人、家庭和企业应对重要挑战，创造新的机遇。",
-    ctaPrimary: "加入早期体验",
+    ctaPrimary: "注册",
     ctaSecondary: "投资者咨询",
     ctaCrowdfund: "1美元众筹致谢"
   },
@@ -633,22 +639,22 @@ const zh: ContentType = {
         tagline: "可信度引擎",
         points: ["AI 可信度评分", "基于技能的验证任务", "个性化职业洞察"],
         betaLink: "https://www.authenlyusa.com",
-        betaLinkText: "访问产品官网"
+        betaLinkText: "访问 Authenly"
       },
       {
         name: "Earnie",
         tagline: "解决家长对孩子屏幕时间问题困扰的 iOS 应用",
         points: ["集成 Apple Screen Time API 实现安全监控", "通过真实奖励激励数字化排毒", "家长与孩子协作的习惯养成模式"],
         betaLink: "https://apps.apple.com/us/app/transeed/id6758642616",
-        betaLinkText: "在 App Store 下载 Beta 版",
+        betaLinkText: "在 Apple Store 下载",
         websiteLink: "https://earnie.transnode.ai",
         websiteLinkText: "访问 Earnie 网站",
-        milestones: ["20K+ 次安装", "Google Play 与 App Store 合计 4K+ 月活跃用户"]
+        milestones: ["40K+ 次安装", "Google Play 与 App Store 合计 9K+ 月活跃用户"]
       },
       {
-        name: "网站开发服务与数字解决方案",
-        tagline: "业务增长",
-        points: ["Shopify", "B2B 落地页", "当地业务", "网站营销服务"]
+        name: "网站与移动应用开发服务及数字解决方案",
+        tagline: "专业团队",
+        points: ["Shopify", "AI 驱动的软件集成", "企业 AI 工作流程改进", "面向各种规模企业的 B2B 落地页"]
       }
     ],
     waitlistBtn: "加入候补名单",
@@ -669,6 +675,12 @@ const zh: ContentType = {
         desc: "",
         link: "https://www.onprimeglobal.com",
         url: "www.onprimeglobal.com"
+      },
+      {
+        name: "Duo Academy Competition Platform",
+        desc: "",
+        link: "https://competition.duoacademy.org/",
+        url: "competition.duoacademy.org"
       }
     ]
   },
@@ -859,7 +871,7 @@ const es: ContentType = {
     focus: "Áreas de Enfoque",
     products: "Productos",
     team: "Equipo",
-    contact: "Contacto"
+    contact: "Formulario de interés"
   },
   hero: {
     badge: "IA para Impacto Global",
@@ -867,7 +879,7 @@ const es: ContentType = {
     headlineHighlight: "impulsa a personas",
     headlineEnd: "y empresas hacia adelante.",
     subheadline: "Creamos productos digitales que ayudan a personas, familias y empresas a afrontar desafíos importantes y generar nuevas oportunidades.",
-    ctaPrimary: "Acceso Anticipado",
+    ctaPrimary: "Registrarse",
     ctaSecondary: "Consulta de Inversores",
     ctaCrowdfund: "Crowdfunding de 1 Dólar"
   },
@@ -936,22 +948,22 @@ const es: ContentType = {
         tagline: "Motor de Credibilidad",
         points: ["Puntuación de credibilidad IA", "Verificación de habilidades", "Información profesional personalizada"],
         betaLink: "https://www.authenlyusa.com",
-        betaLinkText: "Visitar el Sitio Web del Producto"
+        betaLinkText: "Visitar Authenly"
       },
       {
         name: "Earnie",
         tagline: "App iOS para resolver el dolor de cabeza de los padres con el tiempo de pantalla de los niños",
         points: ["Integración con Apple Screen Time API para monitoreo seguro", "Desintoxicación digital incentivada con recompensas reales", "Creación de hábitos colaborativos entre padres e hijos"],
         betaLink: "https://apps.apple.com/us/app/transeed/id6758642616",
-        betaLinkText: "Descargar Beta en App Store",
+        betaLinkText: "Descargar en Apple Store",
         websiteLink: "https://earnie.transnode.ai",
         websiteLinkText: "Visitar Sitio Web Earnie",
-        milestones: ["20K+ instalaciones", "4K+ usuarios activos mensuales en Google Play y App Store"]
+        milestones: ["40K+ instalaciones", "9K+ usuarios activos mensuales en Google Play y App Store"]
       },
       {
-        name: "Servicio de Desarrollo Web y Soluciones Digitales",
-        tagline: "Crecimiento Empresarial",
-        points: ["Shopify", "Página de aterrizaje B2B", "Negocio local", "Servicios de Marketing Web"]
+        name: "Servicios de Desarrollo Web y de Aplicaciones Móviles y Soluciones Digitales",
+        tagline: "Equipo Profesional",
+        points: ["Shopify", "Integraciones de software impulsadas por IA", "Mejora de flujos de trabajo empresariales con IA", "Páginas de aterrizaje B2B para empresas de todos los tamaños"]
       }
     ],
     waitlistBtn: "Unirse a la Lista de Espera",
@@ -972,6 +984,12 @@ const es: ContentType = {
         desc: "",
         link: "https://www.onprimeglobal.com",
         url: "www.onprimeglobal.com"
+      },
+      {
+        name: "Duo Academy Competition Platform",
+        desc: "",
+        link: "https://competition.duoacademy.org/",
+        url: "competition.duoacademy.org"
       }
     ]
   },
@@ -1162,7 +1180,7 @@ const ko: ContentType = {
     focus: "핵심 분야",
     products: "제품",
     team: "팀",
-    contact: "문의하기"
+    contact: "관심 양식"
   },
   hero: {
     badge: "글로벌 임팩트를 위한 AI",
@@ -1170,7 +1188,7 @@ const ko: ContentType = {
     headlineHighlight: "발전을 돕는",
     headlineEnd: "기술.",
     subheadline: "우리는 개인, 가족, 기업이 중요한 과제를 해결하고 새로운 기회를 만들 수 있도록 돕는 디지털 제품을 개발합니다.",
-    ctaPrimary: "초기 액세스 참여",
+    ctaPrimary: "가입하기",
     ctaSecondary: "투자자 문의",
     ctaCrowdfund: "1달러 크라우드펀딩 감사"
   },
@@ -1239,22 +1257,22 @@ const ko: ContentType = {
         tagline: "신뢰성 엔진",
         points: ["AI 신뢰성 점수", "기술 기반 검증 과제", "개인화된 진로 통찰력"],
         betaLink: "https://www.authenlyusa.com",
-        betaLinkText: "제품 웹사이트 방문"
+        betaLinkText: "Authenly 방문"
       },
       {
         name: "Earnie",
         tagline: "자녀의 스크린 타임 문제로 인한 부모의 고민을 해결하는 iOS 앱",
         points: ["안전한 모니터링을 위한 Apple Screen Time API 통합", "실질적인 보상을 통한 디지털 디톡스 유도", "부모와 자녀가 함께하는 협력적 습관 형성"],
         betaLink: "https://apps.apple.com/us/app/transeed/id6758642616",
-        betaLinkText: "App Store에서 베타 다운로드",
+        betaLinkText: "Apple Store에서 다운로드",
         websiteLink: "https://earnie.transnode.ai",
         websiteLinkText: "Earnie 웹사이트 방문",
-        milestones: ["20K+ 설치", "Google Play 및 App Store 합산 4K+ 월간 활성 사용자"]
+        milestones: ["40K+ 설치", "Google Play 및 App Store 합산 9K+ 월간 활성 사용자"]
       },
       {
-        name: "웹 개발 서비스 및 디지털 솔루션",
-        tagline: "비즈니스 성장",
-        points: ["Shopify", "B2B 랜딩 페이지", "현지 비즈니스", "웹사이트 마케팅 서비스"]
+        name: "웹 및 모바일 앱 개발 서비스와 디지털 솔루션",
+        tagline: "전문 팀",
+        points: ["Shopify", "AI 기반 소프트웨어 통합", "기업용 AI 워크플로 개선", "모든 규모의 비즈니스를 위한 B2B 랜딩 페이지"]
       }
     ],
     waitlistBtn: "대기자 명단 가입",
@@ -1275,6 +1293,12 @@ const ko: ContentType = {
         desc: "",
         link: "https://www.onprimeglobal.com",
         url: "www.onprimeglobal.com"
+      },
+      {
+        name: "Duo Academy Competition Platform",
+        desc: "",
+        link: "https://competition.duoacademy.org/",
+        url: "competition.duoacademy.org"
       }
     ]
   },

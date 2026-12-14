@@ -21,7 +21,7 @@ const LegalPage: React.FC<LegalPageProps> = ({ initialSection = 'terms' }) => {
   ];
 
   return (
-    <div className="max-w-7xl mx-auto px-6 py-12 animate-fade-in">
+    <div className="page-shell animate-fade-in">
       <div className="flex flex-col md:flex-row gap-12">
         {/* Sidebar Navigation */}
         <div className="md:w-1/4 shrink-0">

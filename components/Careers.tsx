@@ -1,6 +1,7 @@
 import React from 'react';
 import { Briefcase } from 'lucide-react';
 import { useLanguage } from './LanguageContext';
+import { NeoSurface } from './ui/NeoBrutal';
 
 const Careers: React.FC = () => {
   const { content } = useLanguage();
@@ -8,7 +9,7 @@ const Careers: React.FC = () => {
   return (
     <section id="careers" className="py-24 bg-white">
       <div className="max-w-5xl mx-auto px-6">
-        <div className="bg-[#0A2540] rounded-3xl p-8 md:p-16 text-center text-white relative overflow-hidden">
+        <NeoSurface tone="ink" className="p-8 md:p-16 text-center text-white relative overflow-hidden">
           {/* Decorative circles */}
           <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-teal-500/20 rounded-full blur-3xl"></div>
           <div className="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-64 h-64 bg-teal-500/20 rounded-full blur-3xl"></div>
@@ -39,7 +40,7 @@ const Careers: React.FC = () => {
               </a>
             </div>
           </div>
-        </div>
+        </NeoSurface>
       </div>
     </section>
   );

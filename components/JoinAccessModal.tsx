@@ -67,7 +67,7 @@ const JoinAccessModal: React.FC<JoinAccessModalProps> = ({ isOpen, onClose }) =>
            </button>
 
            <div className="absolute bottom-6 left-8">
-             <h2 className="text-2xl font-bold text-white tracking-tight">Join Early Access</h2>
+             <h2 className="text-2xl font-bold text-white tracking-tight">Contact Us</h2>
              <p className="text-blue-100 text-sm opacity-90 font-light mt-1">Be the first to use our intelligent tools.</p>
            </div>
         </div>
